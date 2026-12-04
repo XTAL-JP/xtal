@@ -124,6 +124,10 @@ TEMPO Slider という DJ向けのブラウザ拡張機能（Chrome / Firefox）
     { date: '2026-11-28', title: 'Pan Pacific Playa presents K.E.S.R.I.P.', venue: 'LIBUSHI Bashamichi', city: 'Yokohama', type: 'dj',
       note: 'KITANAKA BRICK&WHITE South 1F (by Bashamichi Station) — First held in 2005 at Bar Move, Yokohama; back after 21 years. With PAN PACIFIC PLAYA & family. / Live: 16RENDA, Cherryboy Function, Lil’ Yukichi, LUVRAW, Palmstreet, ZEN-LA-ROCK, AI (愛) / DJ: 37A, DIYZ, dj family, iGa-c, KEIHIN, KESRAW, Latin Quarter, PAPA-P, XTAL, yutaro, Kazunao Nagata, HAPPY SET',
       time: 'Open 16:00 / 16:30–22:00', price: 'Adv ¥2,500 / Door ¥3,000 (incl. 1 drink) — Re-entry allowed' },
+    { date: '2026-12-29', title: 'SOUND ON SKIN #001', venue: 'KILL LIGHT STUDIO', city: 'Tokyo', type: 'live',
+      note: '世田谷区砧 — 世界最黒の無反射素材で覆った超暗黒空間で音楽を体感するライブシリーズの初回 / LIVE: XTAL feat. achico, Masahiro Tobita / DJ: Jin-Pablo / Sound Design: Kazuaki Noguchi｜暗闇演出あり・20歳未満入場不可',
+      time: 'Open 18:00 / Start 18:30', price: 'Adv ¥3,000 (+¥429 fee)',
+      links: [{ label: 'Tickets', url: 'https://killlightstudio.zaiko.io/ja/e/sound-on-skin-001' }] },
     {
       date: '2026-08-21',
       title: 'Photochemical Smog',
